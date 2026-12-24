@@ -1,0 +1,13 @@
+aws-cli/2.44.8 Python/3.14.10 Linux/6.18.64 exe/x86_64.debian.13
+  aws-amplify is already installed (v3) at ~/.agents/skills/aws-amplify. Run "aws agent-toolkit update-skill --skill-name aws-amplify" to update, or remove it first to reinstall.
+14ff3d0279a0b3cd783ef6f13881cd97fbfe05a9ff7fe2bf0679a6974cfff551  ~/.agents/skills/aws-amplify/SKILL.md
+
+Build record — WHATIF
+Command used for installation
+aws agent-toolkit add-skill --skill-name aws-amplify
+Initial CLI message
+  Installed aws-amplify (v3) to Codex — ~/.agents/skills/.
+
+The lines at the top of this file are the CLI recheck and SHA-256 of the installed SKILL.md.
+The coding agent read SKILL.md and references/getting-started.md before implementing this site. The plain HTML guidance shaped the build. It uses public/index.html and an embedded image, no package.json or build service, and the README uses aws amplifygen3 deploy --prebuilt public. The skill informed packaging and deployment design. The simulator logic is original client-side code.
+Local tests covered the restart, NAT failure, balanced plan, exposure flag, reset and download on mobile and desktop. This record does not verify a cloud deployment.
